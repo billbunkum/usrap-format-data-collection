@@ -25,6 +25,8 @@
 #############################################################################
 
 '''
+- V2.6 (future)
+  - [] Add 'Latitude' and 'Longitude' cols (if not present) on Option 2.
 - V2.5
   - [X] For Option 1 "check spatial for missing", add 'Latitude' and 'Longitude' columns
     Idea is to use this .CSV for the actual work and adding missing fields, then easily copy back into the "Option-6...WORKFILE" workflow

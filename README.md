@@ -2,9 +2,11 @@
 
 [Dropbox][1]<link here>
 
+## TERMS
 Format dc => format Data Collection, a.k.a. "format script"
 "DC" => Data Collection
 
+## WORKFLOW
 Takes a .csv in 'spatial' format, i.e. exported from ArcGIS (after HIS data is included).
 Converts all Data into ViDA codes.
 Extrapolates some data from neighboring Rows with identical RT_Unique (Road name) and fills in eligible missing fields.
@@ -12,6 +14,9 @@ Exports various .CSVs to aid in workflow for correcting ERRORS during Data Colle
 Changes Column names into ViDA format.
 Outputs a .CSV in "ViDA" format which can be uploaded to the ViDA site to gain SRS.
 
+## PREPPING FILE FOR ViDA
+- Must add 2 extra columns: 'Latitude' and 'Longitude' (or else ViDA throws odd ERRORS on Validation)
+  [] Will add to Script later
 
 ## USAGE
 - Need Python v3 downloaded
