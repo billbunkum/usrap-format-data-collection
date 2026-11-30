@@ -980,6 +980,18 @@ def whitelist_cols():
 
   return whitelist 
 
+def add_lat_long_cols():
+  # ANCHOR // WORKING // Add in blank Lat/Long cols at end of table (if not already present)
+  new_df = vida_batch.copy()
+
+#  if 'Latitude' not in new_df.columns:
+  new_df['Latitude'] = None
+
+#  if 'Longitude' not in new_df.columns:
+  new_df['Longitude'] = None
+
+  return new_df
+
 # Creates df for Rows with Missing Data
 def logs(new_df, col_keys):
   # Option 2 - Cols are already converted to 'vida' at this point, i.e. different results on Missing
@@ -1304,6 +1316,7 @@ if file_format == 'check_spatial':
 if file_format == 'convert_spatial':
   print('convert spatial')
   new_df = conversion_csv() # Returns 'new_df' with ViDA or Spatial cols in [0] and 'log_missing' in [1]
+  new_df = add_lat_long_cols()
   new_df[1]['Row'] = new_df[1]['Row'] + 2 # Offset Index from 0 so Rows show up properly in Log when referencing original Input File
 
   new_df[0].to_csv(f'OPTION2-convertSpatial--{new_filename}--CODED-FOR-ViDA.csv', index=False) 
