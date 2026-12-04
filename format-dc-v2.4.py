@@ -980,17 +980,21 @@ def whitelist_cols():
 
   return whitelist 
 
-def add_lat_long_cols():
+def add_lat_long_cols(new_df):
   # ANCHOR // WORKING // Add in blank Lat/Long cols at end of table (if not already present)
-  new_df = vida_batch.copy()
 
-#  if 'Latitude' not in new_df.columns:
-  new_df['Latitude'] = None
+  df = new_df[0] # 1
 
-#  if 'Longitude' not in new_df.columns:
-  new_df['Longitude'] = None
+  for col in ("Latitude", "Longitude"): # 2
+    df.insert(len(df.columns), col, np.nan, allow_duplicates=True) # 3
 
   return new_df
+## NOTES:
+'''
+- 1 Shared reference mutation: Because df points to new_df[0] without .copy(), any DataFrame held elsewhere with that same reference is also modified in place.
+- 2 Duplicate column indexing: Downstream code indexing df['Latitude'] will get a two-column DataFrame instead of a single Series; use df.iloc[:, -2] and df.iloc[:, -1] when targeting the appended columns by position.
+- 3 df.insert(loc, column, value, allow_duplicates=True/False)
+'''
 
 # Creates df for Rows with Missing Data
 def logs(new_df, col_keys):
@@ -1316,7 +1320,7 @@ if file_format == 'check_spatial':
 if file_format == 'convert_spatial':
   print('convert spatial')
   new_df = conversion_csv() # Returns 'new_df' with ViDA or Spatial cols in [0] and 'log_missing' in [1]
-  new_df = add_lat_long_cols()
+  new_df = add_lat_long_cols(new_df)
   new_df[1]['Row'] = new_df[1]['Row'] + 2 # Offset Index from 0 so Rows show up properly in Log when referencing original Input File
 
   new_df[0].to_csv(f'OPTION2-convertSpatial--{new_filename}--CODED-FOR-ViDA.csv', index=False) 
