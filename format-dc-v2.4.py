@@ -21,12 +21,14 @@
 #############################################################################
 
 #############################################################################
-# NOTES v. 2.5
+# NOTES v. 2.6
 #############################################################################
 
 '''
-- V2.6 (future)
-  - [] Add 'Latitude' and 'Longitude' cols (if not present) on Option 2.
+- V2.6 Option 2 Features
+  - [X] Add 'Latitude' and 'Longitude' cols (empty) to end of CSV, on Option 2.
+  - [] Add `pd.Series` to `pd.select` so FLOAT numbers are changed to INT numbers (mimicking opening and saving CSV in Excel to correct ViDA Validator bug)
+  - [] REMOVE --> Continue 'if file_format == 'vida' blocks
 - V2.5
   - [X] For Option 1 "check spatial for missing", add 'Latitude' and 'Longitude' columns
     Idea is to use this .CSV for the actual work and adding missing fields, then easily copy back into the "Option-6...WORKFILE" workflow
@@ -52,9 +54,11 @@
       These should "never" happen with Option 6 'guess missing', but we should check to make sure they are stripped regardless
       - [] 'Lane width'
       - [] 'Speed limit'
-  - [] CHECK --> Bug in 'Speed limit' value, Validation Report says value '35' needed when it exists; maybe Typer Error? with Pandas?
+  - [X] CHECK --> Bug in 'Speed limit' value, Validation Report says value '35' needed when it exists; maybe Typer Error? with Pandas?
+    UPDATE --> "Bug" is in ViDA Validator specs being STRICT about "Optional" duplicate 'Latitude' and 'Longitude' columns at end of CSV; throws ERROR because counts incorrect number of Cols if those duplicates are not present, see v2.6 for FIX.
   - [] CHECK --> Is 'Median Type of Roadway' being derived??? Search 'derive' for def
-  - [] REMOVE --> 'if file_format == 'vida' blocks
+  - [X] REMOVE --> 'if file_format == 'vida' blocks
+    UPDATE --> See v2.6
 
 - V2.3.4 BETA
   - [X] !!!Critical Bug - Option 5 is killing 'Image Reference' somehow!!!
@@ -370,14 +374,8 @@ def speed_limit(): # ANCHOR // CHECK // Do we need to use both 'series1' and 'se
  
 def motorcycle_speed_limit():
 # X: as Speed limit
-
-  if file_format == 'vida':
-    moto = 'Motorcycle speed limit'
-    speed = 'Speed limit'
-
-  else:
-    moto = 'Motorcycle_speed_limit'
-    speed = 'Speed_Limit_Posted_MPH'
+  moto = 'Motorcycle_speed_limit'
+  speed = 'Speed_Limit_Posted_MPH'
 
   # Process different from 'speed_limit()' because multiple columns here in play instead of one
   num = batch[f'{speed}'] # batch "speed" into 'num'; do this so we can pipe into 'speed_to_code()'
@@ -386,14 +384,8 @@ def motorcycle_speed_limit():
 
 def truck_speed_limit():
 # Y: as Speed limit (unless listed)
-
-  if file_format == 'vida':
-    truck = 'Truck speed limit'
-    speed = 'Speed limit'
-
-  else:
-    truck = 'Truck_speed_limit'
-    speed = 'Speed_Limit_Posted_MPH'
+  truck = 'Truck_speed_limit'
+  speed = 'Speed_Limit_Posted_MPH'
 
   num = batch[f'{speed}']
   vida_batch[f'{truck}'] = num
@@ -401,14 +393,8 @@ def truck_speed_limit():
 
 def operating_speed_85th():
   # BQ: as Speed limit
-
-  if file_format == 'vida':
-    operating = 'Operating Speed (85th percentile)'
-    speed = 'Speed limit'
-
-  else:
-    operating = 'Operating_Speed__85th_percentile_'
-    speed = 'Speed_Limit_Posted_MPH'
+  operating = 'Operating_Speed__85th_percentile_'
+  speed = 'Speed_Limit_Posted_MPH'
 
   num = batch[f'{speed}']
   vida_batch[f'{operating}'] = num 
@@ -417,13 +403,8 @@ def operating_speed_85th():
 def operating_speed_mean():
   # BR: as Speed limit
 
-  if file_format == 'vida':
-    mean = 'Operating Speed (mean)'
-    speed = 'Speed limit'
-
-  else:
-    mean = 'Operating_Speed__mean_'
-    speed = 'Speed_Limit_Posted_MPH'
+  mean = 'Operating_Speed__mean_'
+  speed = 'Speed_Limit_Posted_MPH'
 
   num = batch[f'{speed}']
   vida_batch[f'{mean}'] = num 
@@ -433,7 +414,7 @@ def operating_speed_mean():
 def speed_to_code(col, num):
   ## 'num' is a pandas.Series; 'col' is a string 'Column name'
   # np.select() will assign NaN as 0's, unless Default to 'np.nan'
-  vida_batch[col] = np.select(
+  arr = np.select(
     [
       num >= 85, # code 45
       num >= 75, # code 43
@@ -448,14 +429,29 @@ def speed_to_code(col, num):
     default = np.nan 
   )
 
+  vida_batch[col] = pd.Series(arr, index=num.index, name=col, copy=False).astype("Int64")
+
+'''
+  vida_batch[col] = np.select(
+    [
+      num >= 85, # code 45
+      num >= 75, # code 43
+      num >= 65, # code 41
+      num >= 55, # code 39
+      num >= 45, # code 37
+      num >= 35, # code 35
+      num >= 20, # code 33, I am including speeds of 20-34 here
+      num < 20 # code 31
+    ],
+    [45, 43, 41, 39, 37, 35, 33, 31],
+    default = np.nan 
+  )
+'''
+
 def differential_speed_limits():
   # Z: as Speed limit (unless listed)
   # code is either '1' (not present) or '2' (present)
-  if file_format == 'vida':
-    diff = 'Differential speed limits'
-
-  else:
-    diff = 'Differential_speed_limits'
+  diff = 'Differential_speed_limits'
 
   # EXPLAIN: Replace empty Strings with NaN (Pandas doesn't treat '' as Missing)
   vida_batch[f'{diff}'] = vida_batch[f'{diff}'].replace('', np.nan) ## This ensures it will be either a 0 or 1, thus should never be caught in Option 2 Missing Log
@@ -463,7 +459,7 @@ def differential_speed_limits():
     # +1 -> 0-1 not present; 1-2 present
   vida_batch[f'{diff}'] = vida_batch[f'{diff}'].notna().astype(int) + 1
 
-def number_of_lanes(): # // ANCHOR // WORKING // Need to ALIGN this with Option 6 'guess_number_of_lanes()'
+def number_of_lanes(): 
   # AO: 
   #  if Median_Type_of_Roadway = "Divided Highway" -> Lanes_Number_Cardinal
   #  if Median_Type_of_Roadway = "Undivided Highway" -> Lanes_Total_Number_Driving
@@ -504,7 +500,7 @@ def number_of_lanes_to_code_undivided(col, mask_undiv):
   # Values for cells in 'col'
   series = vida_batch.loc[mask_undiv, col]
   
-  vida_batch.loc[mask_undiv, col] = np.select(
+  arr = np.select(
     [
       series >= 6,
       series == 5,
@@ -514,8 +510,11 @@ def number_of_lanes_to_code_undivided(col, mask_undiv):
       series == 1
     ],
     [4, 6, 4, 5, 2, 1],
-    default = vida_batch.loc[mask_undiv, col] ## Setting DEFAULT to NaN / Missing
+    default = series, 
   )
+
+  vida_batch[col] = vida_batch[col].astype("Int64")
+  vida_batch.loc[mask_undiv, col] = pd.Series(arr, index=series.index, name=col, copy=False).astype("Int64")
  
 # AUX Function 
 def number_of_lanes_to_code_divided(col, mask_div): 
@@ -524,7 +523,7 @@ def number_of_lanes_to_code_divided(col, mask_div):
   # Values for cells in 'col'
   series = vida_batch.loc[mask_div, col]
   
-  vida_batch.loc[mask_div, col] = np.select(
+  arr = np.select(
     [
       series >= 4,
       series == 3,
@@ -532,37 +531,37 @@ def number_of_lanes_to_code_divided(col, mask_div):
       series == 1
     ],
     [4, 3, 2, 1],
-    default = vida_batch.loc[mask_div, col] ## Setting DEFAULT to NaN / Missing
+    default = series,
   )
+
+  vida_batch[col] = vida_batch[col].astype("Int64")
+  vida_batch.loc[mask_div, col] = pd.Series(arr, index=series.index, name=col, copy=False).astype("Int64") 
   
 def lane_width():
   # ap: lane_width_feet 
 #  lane = 'lane_width' # for vida
-  if file_format == 'sr4d': # ANCHOR / WORKING: Refactor this if/else to avoid 'sr4d' and unused code.
-    col = 'Lane width'
-    lane_width = 'Lane width'
-
-  else:
-    col = 'Lane_Width_Feet' # for export from arcgis
-    lane_width = 'Lane_width'
+  col = 'Lane_Width_Feet' # for export from arcgis
+  lane_width = 'Lane_width'
  
   vida_batch[f'{lane_width}'] = batch[f'{col}']
-  mask = vida_batch[f'{lane_width}']
+  widths = vida_batch[f'{lane_width}']
 
-  lane_width_to_code(lane_width, mask)
+  lane_width_to_code(lane_width, widths)
 
 # AUX Function
 # convert lane_width_feet into vida code and place into 'lane_width'
-def lane_width_to_code(col, mask):
-  vida_batch[col] = np.select(
+def lane_width_to_code(col, widths):
+  arr = np.select(
     [
-      mask >= 10.66,
-      mask >= 9.02,
-      mask >= 0
+      widths >= 10.66,
+      widths >= 9.02,
+      widths >= 0
     ],
     [1, 2, 3],
     default = np.nan
   )
+
+  vida_batch[col] = pd.Series(arr, index=widths.index, name=col, copy=False).astype("Int64")
 
 '''
 3	narrow (≥ 0m to < 2.75m) -> >= 0ft to < 9.02ft
@@ -630,6 +629,7 @@ def road_volume_to_code(vol, num):
     ],
     [1, 2, 3, 4, 5, 6, 7]
   )
+
 '''
 1	≥15,000 vehicles
 2	10,000 to 15,000 vehicles
@@ -980,21 +980,6 @@ def whitelist_cols():
 
   return whitelist 
 
-def add_lat_long_cols(new_df):
-  # ANCHOR // WORKING // Add in blank Lat/Long cols at end of table (if not already present)
-
-  df = new_df[0] # 1
-
-  for col in ("Latitude", "Longitude"): # 2
-    df.insert(len(df.columns), col, np.nan, allow_duplicates=True) # 3
-
-  return new_df
-## NOTES:
-'''
-- 1 Shared reference mutation: Because df points to new_df[0] without .copy(), any DataFrame held elsewhere with that same reference is also modified in place.
-- 2 Duplicate column indexing: Downstream code indexing df['Latitude'] will get a two-column DataFrame instead of a single Series; use df.iloc[:, -2] and df.iloc[:, -1] when targeting the appended columns by position.
-- 3 df.insert(loc, column, value, allow_duplicates=True/False)
-'''
 
 # Creates df for Rows with Missing Data
 def logs(new_df, col_keys):
@@ -1152,7 +1137,11 @@ def derive_median_type_of_roadway():
 
   choices = ['Divided Highway', 'Undivided Highway']
   
-  df['Median_Type_of_Roadway'] = np.select(conditions, choices, default=df['Median_Type_of_Roadway'])
+  df['Median_Type_of_Roadway'] = np.select(
+    conditions, 
+    choices, 
+    default=df['Median_Type_of_Roadway']
+  )
   
   return df['Median_Type_of_Roadway']
 '''
@@ -1267,6 +1256,28 @@ def intersection_checks():
   vida_batch.loc[mask_intersection_type, 'Intersection_channelisation'] = 1
 #  vida_batch.loc[mask_intersection_type, 'Traffic_Last_Count'] = 7 # 'spatial' name for 'Vehicle flow (AADT)'
 
+###################################################################################################################
+# EXTRA ViDA VALIDATION FORMATTING
+###################################################################################################################
+
+# During Option 2, Add in blank Lat/Long cols at end of table, for ViDA Validation
+def add_lat_long_cols(new_df):
+  df = new_df[0] # 1
+
+  for col in ("Latitude", "Longitude"): # 2
+    df.insert(len(df.columns), col, np.nan, allow_duplicates=True) # 3
+
+  return new_df
+## NOTES:
+'''
+- 1 Shared reference mutation: Because df points to new_df[0] without .copy(), any DataFrame held elsewhere with that same reference is also modified in place.
+- 2 Duplicate column indexing: Downstream code indexing df['Latitude'] will get a two-column DataFrame instead of a single Series; use df.iloc[:, -2] and df.iloc[:, -1] when targeting the appended columns by position.
+- 3 df.insert(loc, column, value, allow_duplicates=True/False)
+'''
+
+def format_distance(new_df): # ANCHOR // WORKING // Trying to remove trailing .0's, e.g. 4.0 -> 4, but keep other FLOATS
+  ...
+
 
 ###################################################################################################################
 # FUNCTION CALLS FOR 'convert spatial' // ANCHOR // SECTION
@@ -1321,9 +1332,10 @@ if file_format == 'convert_spatial':
   print('convert spatial')
   new_df = conversion_csv() # Returns 'new_df' with ViDA or Spatial cols in [0] and 'log_missing' in [1]
   new_df = add_lat_long_cols(new_df)
+  #new_df = format_distance(new_df)
   new_df[1]['Row'] = new_df[1]['Row'] + 2 # Offset Index from 0 so Rows show up properly in Log when referencing original Input File
 
-  new_df[0].to_csv(f'OPTION2-convertSpatial--{new_filename}--CODED-FOR-ViDA.csv', index=False) 
+  new_df[0].to_csv(f'OPTION2-convertSpatial--{new_filename}--CODED-FOR-ViDA.csv', index=False, lineterminator="\r\n", encoding="utf-8") 
   new_df[1].to_csv(f'OPTION2-convertSpatial--{new_filename}--LOG-MISSING-CELLS.csv', index=False)
 
 # Option '3'; removes unnecessary Cols for fixing Missed, Errors, etc.
