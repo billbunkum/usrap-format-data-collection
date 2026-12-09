@@ -1,0 +1,25 @@
+Row number,Report Severity,Report Text,Column Number(s),Column Letter(s),Column Name(s),Column Value(s)
+2,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,4|1
+2,warning,"Unlikely combination of Property Access Points (none) and Land Use Driver-Side (developed) and, or Passenger-Side (developed)",40|20,AN|T,Property access points|Land use - driver-side,4|4
+8,warning,Unlikely combination of Area Type (rural) and Land Use Passenger-side (urban),21|22,U|V,Land use - passenger-side|Area type,3|1
+48,warning,"Unlikely combination of Property Access Points (multiple residential) and Land Use Driver-Side (undeveloped) and, or Passenger-Side (undeveloped)",40|21,AN|U,Property access points|Land use - passenger-side,2|2
+174,warning,Unlikely combination of Median Type (physical median) and Roadside Driver-side Object (safety barrier),30|27,AD|AA,Roadside severity - driver-side object|Median type,2|6
+544,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,2|2
+545,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,2|2
+2454,warning,Unlikely combination of Number of lanes recorded and Carriageway type recorded,41|13,AO|M,Number of lanes|Carriageway,1|2
+2693,error,A driver-side object of None can only be recorded in combination with a distance of >10m,29|30,AC|AD,Roadside severity - driver-side distance|Roadside severity - driver-side object,3|17
+2732,error,A passenger-side object of None can only be recorded in combination with a distance of >10m,31|32,AE|AF,Roadside severity - passenger-side distance|Roadside severity - passenger-side object,2|17
+5905,warning,The Median Type recorded does not correspond with the Carriageway code recorded,27|13,AA|M,Median type|Carriageway,11|1
+6384,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+6384,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+8353,warning,For a Carriageway that is Undivided a Median Type with a barrier or physical separation >5m is not compatible,13|27,M|AA,Carriageway|Median type,3|5
+8807,warning,Shoulder Rumble Strips recorded without associated Paved Shoulder Driver-side,33|34,AG|AH,Shoulder rumble strips|Paved shoulder - driver-side,2|4
+9693,warning,Roadside Passenger-side Distance (under 1m) is less than the Paved Shoulder Passenger-side Width (over 1m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,1|2
+11898,warning,Roadside Driver-side Distance (under 1m) is less than the Paved Shoulder Driver-side Width (over 1m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,1|2
+13965,warning,Shoulder Rumble Strips recorded is unlikely with Delineation recorded (poor),33|48,AG|AV,Shoulder rumble strips|Delineation,2|2
+14441,warning,For a Carriageway that is Undivided the Intersection Type is unlikely to be a Median Crossing Point,13|36,M|AJ,Carriageway|Intersection type,3|16
+24594,warning,Centreline Rumble Strips recorded is unlikely with Delineation recorded (poor),28|48,AB|AV,Centreline rumble strips|Delineation,2|2
+53822,warning,Unlikely combination of Pedestrian crossing side road recorded and Intersection type,36|52,AJ|AZ,Intersection type|Pedestrian crossing facilities - intersecting road,13|5
+67564,warning,For a Speed Limit below 24mph: The Operating Speed (85th percentile) would be expected to be below 45mph,23|69,W|BQ,Speed limit|Operating Speed (85th percentile),31|37
+73606,warning,"All Dates should be supplied in ISO-8601 format: eg 2025-09-25: Year-month-day, Value should be a date in ISO-8601 format (eg 2025-09-25: Year-month-day)",3,C,Road survey date,1
+91336,warning,Unlikely combination of Median Type recorded (safety barrier) and Roadside Driver-side Object (non-safety barrier),30|27,AD|AA,Roadside severity - driver-side object|Median type,13|2

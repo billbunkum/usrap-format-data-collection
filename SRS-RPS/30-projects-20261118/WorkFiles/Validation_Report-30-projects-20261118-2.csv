@@ -1,0 +1,1145 @@
+Row number,Report Severity,Report Text,Column Number(s),Column Letter(s),Column Name(s),Column Value(s)
+2,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+2,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+2,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+2,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+3,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+3,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+3,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+3,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+4,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+4,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+4,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+4,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+5,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+5,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+5,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+5,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+6,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+6,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+6,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+6,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+7,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+7,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+7,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+7,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+8,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+8,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+8,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+8,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+9,error,"If there is an intersection, then there must be quality and intersecting volume values; if there is no intersection, there must not be quality or intersecting volume values",38|36|39,AL|AJ|AM,Intersecting road volume|Intersection type|Intersection quality,7|1|1
+9,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+9,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+9,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+10,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+10,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+10,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+11,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+11,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+11,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+12,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+12,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+12,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+12,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+13,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+13,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+13,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+13,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+14,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+14,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+14,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+14,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+15,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+15,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+15,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+15,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+16,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+16,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+16,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+16,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+17,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+17,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+17,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+17,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+18,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+18,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+18,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+18,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+19,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+19,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+19,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+20,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+20,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+20,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+21,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+21,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+21,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+21,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+22,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+22,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+22,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+22,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+23,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+23,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+23,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+23,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+24,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+24,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+24,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+25,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+25,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+25,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+26,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+26,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+26,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+26,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+27,warning,Unlikely combination of Median Type recorded (safety barrier) and Roadside Driver-side Object (non-safety barrier),30|27,AD|AA,Roadside severity - driver-side object|Median type,13|15
+27,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+27,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+27,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+27,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+28,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+28,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+28,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+29,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+29,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+29,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+30,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+30,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+30,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+31,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+31,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+32,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+32,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+33,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+33,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+34,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+34,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+35,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+35,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+36,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+36,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+36,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+37,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+37,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+37,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+38,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+38,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+38,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+39,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+39,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+39,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+40,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+40,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+40,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+41,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+41,warning,"Unlikely combination of Property Access Points (none) and Land Use Driver-Side (developed) and, or Passenger-Side (developed)",40|20,AN|T,Property access points|Land use - driver-side,4|4
+42,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+42,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+43,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+43,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+44,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+44,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+45,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+45,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+46,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+46,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+47,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+47,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+48,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+48,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+49,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+49,warning,"Unlikely combination of Property Access Points (none) and Land Use Driver-Side (developed) and, or Passenger-Side (developed)",40|21,AN|U,Property access points|Land use - passenger-side,4|4
+50,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+50,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+51,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+52,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+52,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+53,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+53,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+54,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+54,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+55,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+55,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+56,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+56,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+57,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+57,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+58,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+58,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+59,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+60,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+60,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+61,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+61,warning,"Unlikely combination of Property Access Points (none) and Land Use Driver-Side (developed) and, or Passenger-Side (developed)",40|21,AN|U,Property access points|Land use - passenger-side,4|4
+62,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+62,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+63,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+63,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+64,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+64,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+65,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+65,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+66,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+66,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+67,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+67,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+68,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+68,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+69,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+70,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+71,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+71,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+72,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+72,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+73,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+74,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+74,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+75,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+75,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+76,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+76,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+77,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+77,warning,"Unlikely combination of Property Access Points (multiple residential) and Land Use Driver-Side (undeveloped) and, or Passenger-Side (undeveloped)",40|20,AN|T,Property access points|Land use - driver-side,2|1
+78,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+78,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+79,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+83,warning,Unlikely combination of Area Type (rural) and Land Use Passenger-side (urban),21|22,U|V,Land use - passenger-side|Area type,3|1
+90,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,3|1
+90,warning,Unlikely combination of Area Type (rural) and Land Use Passenger-side (urban),21|22,U|V,Land use - passenger-side|Area type,3|1
+94,warning,Unlikely combination of Area Type (rural) and Land Use Passenger-side (urban),21|22,U|V,Land use - passenger-side|Area type,4|1
+95,warning,Unlikely combination of Area Type (rural) and Land Use Passenger-side (urban),21|22,U|V,Land use - passenger-side|Area type,4|1
+101,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,3|1
+101,warning,"Unlikely combination of Property Access Points (none) and Land Use Driver-Side (developed) and, or Passenger-Side (developed)",40|20,AN|T,Property access points|Land use - driver-side,4|3
+104,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,3|1
+110,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,3|1
+113,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,3|1
+115,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,3|1
+116,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,3|1
+120,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,3|1
+121,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,3|1
+122,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,3|1
+123,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,4|1
+124,warning,Shoulder Rumble Strips recorded without associated Paved Shoulder Driver-side,33|34,AG|AH,Shoulder rumble strips|Paved shoulder - driver-side,2|4
+125,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+126,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+126,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+127,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+127,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+127,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+128,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+128,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+128,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+129,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+129,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+129,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+129,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+130,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+130,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+130,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+130,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+131,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+131,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+131,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+131,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+132,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+132,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+132,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+132,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+133,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+133,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+133,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+133,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+134,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+134,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+134,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+134,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+135,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+135,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+135,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+136,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+136,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+136,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+137,error,"If there is an intersection, then there must be quality and intersecting volume values; if there is no intersection, there must not be quality or intersecting volume values",38|36|39,AL|AJ|AM,Intersecting road volume|Intersection type|Intersection quality,7|1|1
+137,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+137,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+137,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+138,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+138,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+138,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+138,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+139,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+139,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+139,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+139,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+140,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+140,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+140,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+140,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+141,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+141,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+141,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+141,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+142,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+142,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+142,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+143,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+143,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+143,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+144,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+144,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+144,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+145,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+145,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+145,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+146,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+146,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+146,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+147,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+147,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+147,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+148,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+148,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+148,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+149,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+149,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+149,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+150,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+150,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+150,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+151,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+151,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+152,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+152,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+153,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+153,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+154,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+154,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+155,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+155,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+156,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+156,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+157,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+157,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+158,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+158,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+159,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+159,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+160,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+160,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+160,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+161,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+161,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+161,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+162,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+162,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+162,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+163,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+163,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+163,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+164,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+164,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+165,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+165,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+166,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+166,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+167,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+167,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+168,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+168,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+169,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+169,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+170,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+170,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+171,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+171,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+171,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+172,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+172,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+172,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+173,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+173,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+173,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+174,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+174,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+174,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+174,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+175,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+175,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+175,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+176,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+176,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+176,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+176,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+177,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+177,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+177,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+177,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+178,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+178,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+178,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+178,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+179,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+179,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+179,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+179,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+180,warning,Unlikely combination of Median Type recorded (safety barrier) and Roadside Driver-side Object (non-safety barrier),30|27,AD|AA,Roadside severity - driver-side object|Median type,13|2
+180,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+180,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+180,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+180,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+181,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+181,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+182,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+182,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+183,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+183,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+184,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+184,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+185,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+185,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+186,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+186,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+186,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+186,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+187,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+187,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+187,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+187,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+188,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+188,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+188,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+188,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+189,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+189,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+189,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+189,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+190,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+190,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+190,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+190,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+191,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+191,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+191,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+191,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+192,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+192,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+192,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+192,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+193,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+193,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+193,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+193,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+194,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+194,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+194,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+194,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+195,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+195,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+195,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+195,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+196,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+196,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+196,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+197,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+197,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+197,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+198,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+198,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+198,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+199,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+199,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+199,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+200,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+200,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+200,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+201,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+201,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+201,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+202,warning,Unlikely combination of Median Type recorded (safety barrier) and Roadside Driver-side Object (non-safety barrier),30|27,AD|AA,Roadside severity - driver-side object|Median type,13|2
+202,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+202,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+203,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+203,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+203,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+204,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+204,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+204,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+205,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+205,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+205,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+206,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+206,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+206,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+207,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+207,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+207,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+208,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+208,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+208,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+209,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+209,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+209,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+210,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+210,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+210,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+213,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+213,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+213,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+213,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+214,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+214,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+214,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+214,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+215,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+215,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+215,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+216,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+216,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+216,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+217,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+217,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+217,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+218,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+218,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+218,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+219,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+219,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+219,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+220,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+220,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+220,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+221,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+221,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+221,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+222,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+222,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+222,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+223,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+223,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+223,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+224,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+224,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+225,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+225,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+226,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+226,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+226,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+226,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+227,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+227,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+227,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+227,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+228,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+228,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+229,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+229,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+229,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+230,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+230,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+231,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+231,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+232,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+232,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+233,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+233,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+234,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+234,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+235,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+235,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+236,error,"If there is an intersection, then there must be quality and intersecting volume values; if there is no intersection, there must not be quality or intersecting volume values",38|36|39,AL|AJ|AM,Intersecting road volume|Intersection type|Intersection quality,7|1|1
+236,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+236,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+237,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+237,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+238,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+238,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+239,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+239,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+240,error,"If there is an intersection, then there must be quality and intersecting volume values; if there is no intersection, there must not be quality or intersecting volume values",38|36|39,AL|AJ|AM,Intersecting road volume|Intersection type|Intersection quality,7|1|1
+240,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+240,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+241,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+241,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+242,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+242,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+243,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+243,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+243,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+244,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+244,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+244,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+245,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+245,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+245,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+246,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+246,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+246,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+247,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+247,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+247,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+248,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+248,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+248,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+249,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+249,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+249,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+250,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+250,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+250,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+250,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+251,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+251,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+251,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+252,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+252,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+252,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+253,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+253,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+253,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+254,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+254,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+254,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+255,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+255,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+255,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+256,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+256,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+256,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+256,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+257,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+257,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+257,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+257,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+258,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+258,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+258,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+258,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+259,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+259,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+259,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+259,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+260,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+260,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+260,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+260,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+261,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+261,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+261,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+262,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+262,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+262,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+263,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+263,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+263,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+264,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+264,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+264,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+264,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+265,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+265,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+265,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+265,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+266,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+266,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+266,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+266,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+267,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+267,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+267,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+267,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+268,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+268,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+268,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+269,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+269,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+269,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+270,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+270,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+270,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+271,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+271,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+271,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+271,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+272,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+272,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+272,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+272,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+273,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+273,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+273,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+273,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+274,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+274,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+274,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+274,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+275,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+275,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+275,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+275,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+276,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+276,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+276,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+277,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+277,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+277,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+278,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+278,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+278,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+279,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+279,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+279,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+280,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+280,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+280,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+281,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+281,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+281,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+282,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+282,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+282,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+282,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+283,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+283,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+283,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+283,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+284,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+284,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+284,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+284,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+285,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+285,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+285,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+286,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+286,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+286,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+287,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+287,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+287,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+288,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+288,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+288,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+289,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+289,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+289,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+290,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+290,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+290,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+290,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+291,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+291,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+291,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+291,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+292,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+292,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+292,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+293,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+293,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+293,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+294,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+294,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+294,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+294,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+295,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+295,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+295,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+295,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+296,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+296,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+296,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+296,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+297,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+297,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+297,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+297,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+298,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+298,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+298,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+298,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+299,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+299,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+299,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+299,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+300,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+300,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+300,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+300,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+301,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+301,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+301,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+301,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+302,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+302,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+302,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+302,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+303,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+303,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+303,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+303,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+304,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+304,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+304,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+304,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+305,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+305,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+305,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+305,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+306,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+306,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+306,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+306,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+307,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+307,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+307,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+308,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+308,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+308,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+309,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+309,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+309,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+310,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+310,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+310,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+311,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+311,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+311,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+312,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+312,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+312,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+313,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+313,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+313,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+313,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+314,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+314,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+314,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+314,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+315,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+315,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+315,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+315,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+316,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+316,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+316,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+316,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+317,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+317,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+317,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+317,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+318,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+318,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+318,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+318,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+322,warning,Unlikely combination of Area Type (rural) and Land Use Passenger-side (urban),21|22,U|V,Land use - passenger-side|Area type,4|1
+323,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,4|1
+324,warning,Unlikely combination of Area Type (rural) and Land Use Passenger-side (urban),21|22,U|V,Land use - passenger-side|Area type,4|1
+325,warning,Unlikely combination of Area Type (rural) and Land Use Passenger-side (urban),21|22,U|V,Land use - passenger-side|Area type,4|1
+325,warning,"Unlikely combination of Property Access Points (none) and Land Use Driver-Side (developed) and, or Passenger-Side (developed)",40|21,AN|U,Property access points|Land use - passenger-side,4|4
+326,warning,Unlikely combination of Area Type (rural) and Land Use Passenger-side (urban),21|22,U|V,Land use - passenger-side|Area type,4|1
+327,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,4|1
+327,warning,Unlikely combination of Area Type (rural) and Land Use Passenger-side (urban),21|22,U|V,Land use - passenger-side|Area type,4|1
+328,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,4|1
+328,warning,Unlikely combination of Area Type (rural) and Land Use Passenger-side (urban),21|22,U|V,Land use - passenger-side|Area type,4|1
+329,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,4|1
+329,warning,Unlikely combination of Area Type (rural) and Land Use Passenger-side (urban),21|22,U|V,Land use - passenger-side|Area type,4|1
+330,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,4|1
+330,warning,Unlikely combination of Area Type (rural) and Land Use Passenger-side (urban),21|22,U|V,Land use - passenger-side|Area type,4|1
+331,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,4|1
+331,warning,Unlikely combination of Area Type (rural) and Land Use Passenger-side (urban),21|22,U|V,Land use - passenger-side|Area type,4|1
+332,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,4|1
+332,warning,Unlikely combination of Area Type (rural) and Land Use Passenger-side (urban),21|22,U|V,Land use - passenger-side|Area type,4|1
+333,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,4|1
+333,warning,Unlikely combination of Area Type (rural) and Land Use Passenger-side (urban),21|22,U|V,Land use - passenger-side|Area type,4|1
+334,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,4|1
+334,warning,Unlikely combination of Area Type (rural) and Land Use Passenger-side (urban),21|22,U|V,Land use - passenger-side|Area type,4|1
+336,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+336,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+336,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+337,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+337,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+337,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+337,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+338,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+338,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+338,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+338,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+339,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+339,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+339,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+339,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+340,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+340,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+340,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+341,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+341,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+341,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+342,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+342,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+342,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+343,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+343,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+343,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+344,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+344,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+344,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+345,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+345,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+345,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+346,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+346,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+346,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+347,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+347,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+347,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+348,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+348,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+348,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+348,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+349,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+349,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+349,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+350,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+350,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+350,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+351,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+351,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+351,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+352,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+352,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+352,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+353,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+353,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+353,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+354,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+354,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+354,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+355,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+355,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+355,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+356,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+356,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+356,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+356,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+357,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+357,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+357,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+357,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+358,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+358,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+358,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+358,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+359,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+359,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+359,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+360,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+360,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+360,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+361,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+361,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+361,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+362,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+362,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+362,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+363,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+363,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+363,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+364,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+364,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+364,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+364,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+365,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+365,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+365,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+365,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+366,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+366,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+366,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+366,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+367,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+367,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+367,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+368,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+368,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+368,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+369,error,"If there is an intersection, then there must be quality and intersecting volume values; if there is no intersection, there must not be quality or intersecting volume values",38|36|39,AL|AJ|AM,Intersecting road volume|Intersection type|Intersection quality,7|1|1
+369,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+369,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+369,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+370,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+370,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+370,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+371,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+371,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+371,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+372,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+372,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+372,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+373,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+373,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+373,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+374,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+374,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+374,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+375,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+375,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+375,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+376,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+376,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+376,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+377,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+377,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+377,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+378,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+378,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+378,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+379,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+379,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+379,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+380,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+380,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+380,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+381,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+381,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+381,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+382,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+382,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+382,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+382,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+383,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+383,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+383,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+384,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+384,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+384,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+385,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+385,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+385,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+385,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+386,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+386,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+386,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+387,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+387,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+388,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+388,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+389,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+389,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+390,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+390,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+390,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+391,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+391,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+391,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+392,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+392,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+392,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+393,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+393,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+393,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+394,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+394,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+394,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+395,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+395,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+395,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+396,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+396,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+396,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+396,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+397,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+397,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+397,warning,Roadside Driver-side Distance (under 5m) is less than the Paved Shoulder Driver-side Width (over 2.4m),29|34,AC|AH,Roadside severity - driver-side distance|Paved shoulder - driver-side,2|1
+397,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+398,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+398,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+398,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+399,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+399,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+399,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+399,warning,Shoulder Rumble Strips recorded without associated Paved Shoulder Driver-side,33|34,AG|AH,Shoulder rumble strips|Paved shoulder - driver-side,2|4
+400,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+400,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+400,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+400,warning,Shoulder Rumble Strips recorded without associated Paved Shoulder Driver-side,33|34,AG|AH,Shoulder rumble strips|Paved shoulder - driver-side,2|4
+401,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+401,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+401,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+402,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+402,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+402,warning,Roadside Passenger-side Distance (under 5m) is less than the Paved Shoulder Passenger-side Width (over 2.4m),31|35,AE|AI,Roadside severity - passenger-side distance|Paved shoulder - passenger-side,2|1
+403,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+403,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+404,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+404,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+405,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+405,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+406,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+406,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+407,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+407,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+408,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+408,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+409,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+409,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+410,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+410,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+411,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+411,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+411,warning,Unlikely combination of Number of lanes recorded and Carriageway type recorded,41|13,AO|M,Number of lanes|Carriageway,1|1
+412,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+412,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+413,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+413,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+414,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+414,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+415,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+415,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+416,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+416,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+417,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+417,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+418,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+418,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+419,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+419,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+420,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+420,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+422,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,3|1
+442,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,3|1
+464,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,3|1
+465,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,3|1
+465,warning,Unlikely combination of Area Type (rural) and Land Use Passenger-side (urban),21|22,U|V,Land use - passenger-side|Area type,3|1
+479,warning,Unlikely combination of Area Type (rural) and Land Use Passenger-side (urban),21|22,U|V,Land use - passenger-side|Area type,3|1
+481,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,3|1
+481,warning,Unlikely combination of Area Type (rural) and Land Use Passenger-side (urban),21|22,U|V,Land use - passenger-side|Area type,3|1
+481,warning,"Unlikely combination of Property Access Points (none) and Land Use Driver-Side (developed) and, or Passenger-Side (developed)",40|20|21,AN|T|U,Property access points|Land use - driver-side|Land use - passenger-side,4|3|3
+482,warning,Unlikely combination of Area Type (rural) and Land Use Passenger-side (urban),21|22,U|V,Land use - passenger-side|Area type,3|1
+482,warning,"Unlikely combination of Property Access Points (none) and Land Use Driver-Side (developed) and, or Passenger-Side (developed)",40|21,AN|U,Property access points|Land use - passenger-side,4|3
+483,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,3|1
+485,warning,Unlikely combination of Area Type (rural) and Land Use Passenger-side (urban),21|22,U|V,Land use - passenger-side|Area type,3|1
+487,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,3|1
+488,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,3|1
+489,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,3|1
+489,warning,"Unlikely combination of Property Access Points (none) and Land Use Driver-Side (developed) and, or Passenger-Side (developed)",40|20,AN|T,Property access points|Land use - driver-side,4|3
+494,warning,Unlikely combination of Area Type (rural) and Land Use Passenger-side (urban),21|22,U|V,Land use - passenger-side|Area type,3|1
+496,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,3|1
+498,warning,Unlikely combination of Area Type (rural) and Land Use Passenger-side (urban),21|22,U|V,Land use - passenger-side|Area type,3|1
+504,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,3|1
+504,warning,"Unlikely combination of Property Access Points (none) and Land Use Driver-Side (developed) and, or Passenger-Side (developed)",40|20,AN|T,Property access points|Land use - driver-side,4|3
+517,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,3|1
+519,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,7|1
+522,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,3|1
+522,warning,Unlikely combination of Area Type (rural) and Land Use Passenger-side (urban),21|22,U|V,Land use - passenger-side|Area type,3|1
+526,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,3|1
+526,warning,Unlikely combination of Area Type (rural) and Land Use Passenger-side (urban),21|22,U|V,Land use - passenger-side|Area type,3|1
+527,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,3|1
+527,warning,"Unlikely combination of Property Access Points (none) and Land Use Driver-Side (developed) and, or Passenger-Side (developed)",40|20,AN|T,Property access points|Land use - driver-side,4|3
+533,warning,Unlikely combination of Area Type (rural) and Land Use Passenger-side (urban),21|22,U|V,Land use - passenger-side|Area type,3|1
+534,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,3|1
+534,warning,Unlikely combination of Area Type (rural) and Land Use Passenger-side (urban),21|22,U|V,Land use - passenger-side|Area type,3|1
+537,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,4|1
+537,warning,Unlikely combination of Area Type (rural) and Land Use Passenger-side (urban),21|22,U|V,Land use - passenger-side|Area type,3|1
+541,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,3|1
+541,warning,"Unlikely combination of Property Access Points (none) and Land Use Driver-Side (developed) and, or Passenger-Side (developed)",40|20,AN|T,Property access points|Land use - driver-side,4|3
+542,warning,Unlikely combination of Area Type (rural) and Land Use Driver-side (urban),20|22,T|V,Land use - driver-side|Area type,3|1
+542,warning,"Unlikely combination of Property Access Points (none) and Land Use Driver-Side (developed) and, or Passenger-Side (developed)",40|20,AN|T,Property access points|Land use - driver-side,4|3

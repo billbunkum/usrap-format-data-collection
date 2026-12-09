@@ -1,0 +1,126 @@
+Row number,Report Severity,Report Text,Column Number(s),Column Letter(s),Column Name(s),Column Value(s)
+2,error,"A number of lanes option value must be supplied, Value must be an integer from 1-6",41,AO,Number of lanes,
+2,warning,"Each data point should have at least one image assigned to it, (Max-length 255 characters), Value should not be empty",4,D,Image reference,
+2,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+2,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+2,error,If the Carriageway Type is Divided the Number of Lanes must be compatible,13|41,M|AO,Carriageway|Number of lanes,1|
+3,error,"A number of lanes option value must be supplied, Value must be an integer from 1-6",41,AO,Number of lanes,
+3,warning,"Each data point should have at least one image assigned to it, (Max-length 255 characters), Value should not be empty",4,D,Image reference,
+3,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+3,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+3,error,If the Carriageway Type is Divided the Number of Lanes must be compatible,13|41,M|AO,Carriageway|Number of lanes,1|
+4,error,"A number of lanes option value must be supplied, Value must be an integer from 1-6",41,AO,Number of lanes,
+4,warning,"Each data point should have at least one image assigned to it, (Max-length 255 characters), Value should not be empty",4,D,Image reference,
+4,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+4,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+4,error,If the Carriageway Type is Divided the Number of Lanes must be compatible,13|41,M|AO,Carriageway|Number of lanes,1|
+5,error,"A number of lanes option value must be supplied, Value must be an integer from 1-6",41,AO,Number of lanes,
+5,warning,"Each data point should have at least one image assigned to it, (Max-length 255 characters), Value should not be empty",4,D,Image reference,
+5,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+5,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+5,error,If the Carriageway Type is Divided the Number of Lanes must be compatible,13|41,M|AO,Carriageway|Number of lanes,1|
+6,error,"A number of lanes option value must be supplied, Value must be an integer from 1-6",41,AO,Number of lanes,
+6,warning,"Each data point should have at least one image assigned to it, (Max-length 255 characters), Value should not be empty",4,D,Image reference,
+6,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+6,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+6,error,If the Carriageway Type is Divided the Number of Lanes must be compatible,13|41,M|AO,Carriageway|Number of lanes,1|
+7,error,"A number of lanes option value must be supplied, Value must be an integer from 1-6",41,AO,Number of lanes,
+7,warning,"Each data point should have at least one image assigned to it, (Max-length 255 characters), Value should not be empty",4,D,Image reference,
+7,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+7,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+7,error,If the Carriageway Type is Divided the Number of Lanes must be compatible,13|41,M|AO,Carriageway|Number of lanes,1|
+8,error,"A number of lanes option value must be supplied, Value must be an integer from 1-6",41,AO,Number of lanes,
+8,warning,"Each data point should have at least one image assigned to it, (Max-length 255 characters), Value should not be empty",4,D,Image reference,
+8,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+8,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+8,error,If the Carriageway Type is Divided the Number of Lanes must be compatible,13|41,M|AO,Carriageway|Number of lanes,1|
+9,error,"A number of lanes option value must be supplied, Value must be an integer from 1-6",41,AO,Number of lanes,
+9,warning,"Each data point should have at least one image assigned to it, (Max-length 255 characters), Value should not be empty",4,D,Image reference,
+9,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+9,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+9,error,If the Carriageway Type is Divided the Number of Lanes must be compatible,13|41,M|AO,Carriageway|Number of lanes,1|
+10,error,"A number of lanes option value must be supplied, Value must be an integer from 1-6",41,AO,Number of lanes,
+10,warning,"Each data point should have at least one image assigned to it, (Max-length 255 characters), Value should not be empty",4,D,Image reference,
+10,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+10,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+10,error,If the Carriageway Type is Divided the Number of Lanes must be compatible,13|41,M|AO,Carriageway|Number of lanes,1|
+11,error,"A number of lanes option value must be supplied, Value must be an integer from 1-6",41,AO,Number of lanes,
+11,warning,"Each data point should have at least one image assigned to it, (Max-length 255 characters), Value should not be empty",4,D,Image reference,
+11,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+11,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+11,error,If the Carriageway Type is Divided the Number of Lanes must be compatible,13|41,M|AO,Carriageway|Number of lanes,1|
+12,error,"A number of lanes option value must be supplied, Value must be an integer from 1-6",41,AO,Number of lanes,
+12,warning,"Each data point should have at least one image assigned to it, (Max-length 255 characters), Value should not be empty",4,D,Image reference,
+12,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+12,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+12,error,If the Carriageway Type is Divided the Number of Lanes must be compatible,13|41,M|AO,Carriageway|Number of lanes,1|
+13,error,"A number of lanes option value must be supplied, Value must be an integer from 1-6",41,AO,Number of lanes,
+13,warning,"Each data point should have at least one image assigned to it, (Max-length 255 characters), Value should not be empty",4,D,Image reference,
+13,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+13,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+13,error,If the Carriageway Type is Divided the Number of Lanes must be compatible,13|41,M|AO,Carriageway|Number of lanes,1|
+14,error,"A number of lanes option value must be supplied, Value must be an integer from 1-6",41,AO,Number of lanes,
+14,warning,"Each data point should have at least one image assigned to it, (Max-length 255 characters), Value should not be empty",4,D,Image reference,
+14,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+14,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+14,error,If the Carriageway Type is Divided the Number of Lanes must be compatible,13|41,M|AO,Carriageway|Number of lanes,1|
+15,error,"A number of lanes option value must be supplied, Value must be an integer from 1-6",41,AO,Number of lanes,
+15,warning,"Each data point should have at least one image assigned to it, (Max-length 255 characters), Value should not be empty",4,D,Image reference,
+15,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+15,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+15,error,If the Carriageway Type is Divided the Number of Lanes must be compatible,13|41,M|AO,Carriageway|Number of lanes,1|
+16,error,"A number of lanes option value must be supplied, Value must be an integer from 1-6",41,AO,Number of lanes,
+16,warning,"Each data point should have at least one image assigned to it, (Max-length 255 characters), Value should not be empty",4,D,Image reference,
+16,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+16,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+16,error,If the Carriageway Type is Divided the Number of Lanes must be compatible,13|41,M|AO,Carriageway|Number of lanes,1|
+17,error,"A number of lanes option value must be supplied, Value must be an integer from 1-6",41,AO,Number of lanes,
+17,warning,"Each data point should have at least one image assigned to it, (Max-length 255 characters), Value should not be empty",4,D,Image reference,
+17,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+17,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+17,error,If the Carriageway Type is Divided the Number of Lanes must be compatible,13|41,M|AO,Carriageway|Number of lanes,1|
+18,error,"A number of lanes option value must be supplied, Value must be an integer from 1-6",41,AO,Number of lanes,
+18,warning,"Each data point should have at least one image assigned to it, (Max-length 255 characters), Value should not be empty",4,D,Image reference,
+18,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+18,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+18,error,If the Carriageway Type is Divided the Number of Lanes must be compatible,13|41,M|AO,Carriageway|Number of lanes,1|
+19,error,"A number of lanes option value must be supplied, Value must be an integer from 1-6",41,AO,Number of lanes,
+19,warning,"Each data point should have at least one image assigned to it, (Max-length 255 characters), Value should not be empty",4,D,Image reference,
+19,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+19,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+19,error,If the Carriageway Type is Divided the Number of Lanes must be compatible,13|41,M|AO,Carriageway|Number of lanes,1|
+20,error,"A number of lanes option value must be supplied, Value must be an integer from 1-6",41,AO,Number of lanes,
+20,warning,"Each data point should have at least one image assigned to it, (Max-length 255 characters), Value should not be empty",4,D,Image reference,
+20,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+20,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+20,error,If the Carriageway Type is Divided the Number of Lanes must be compatible,13|41,M|AO,Carriageway|Number of lanes,1|
+21,error,"A number of lanes option value must be supplied, Value must be an integer from 1-6",41,AO,Number of lanes,
+21,warning,"Each data point should have at least one image assigned to it, (Max-length 255 characters), Value should not be empty",4,D,Image reference,
+21,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+21,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+21,error,If the Carriageway Type is Divided the Number of Lanes must be compatible,13|41,M|AO,Carriageway|Number of lanes,1|
+22,error,"A number of lanes option value must be supplied, Value must be an integer from 1-6",41,AO,Number of lanes,
+22,warning,"Each data point should have at least one image assigned to it, (Max-length 255 characters), Value should not be empty",4,D,Image reference,
+22,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+22,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+22,error,If the Carriageway Type is Divided the Number of Lanes must be compatible,13|41,M|AO,Carriageway|Number of lanes,1|
+23,error,"A number of lanes option value must be supplied, Value must be an integer from 1-6",41,AO,Number of lanes,
+23,warning,"Each data point should have at least one image assigned to it, (Max-length 255 characters), Value should not be empty",4,D,Image reference,
+23,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+23,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+23,error,If the Carriageway Type is Divided the Number of Lanes must be compatible,13|41,M|AO,Carriageway|Number of lanes,1|
+24,error,"A number of lanes option value must be supplied, Value must be an integer from 1-6",41,AO,Number of lanes,
+24,warning,"Each data point should have at least one image assigned to it, (Max-length 255 characters), Value should not be empty",4,D,Image reference,
+24,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+24,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+24,error,If the Carriageway Type is Divided the Number of Lanes must be compatible,13|41,M|AO,Carriageway|Number of lanes,1|
+25,error,"A number of lanes option value must be supplied, Value must be an integer from 1-6",41,AO,Number of lanes,
+25,warning,"Each data point should have at least one image assigned to it, (Max-length 255 characters), Value should not be empty",4,D,Image reference,
+25,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+25,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+25,error,If the Carriageway Type is Divided the Number of Lanes must be compatible,13|41,M|AO,Carriageway|Number of lanes,1|
+26,error,"A number of lanes option value must be supplied, Value must be an integer from 1-6",41,AO,Number of lanes,
+26,warning,"Each data point should have at least one image assigned to it, (Max-length 255 characters), Value should not be empty",4,D,Image reference,
+26,warning,Unlikely combination of Area Type (urban) and Land Use Driver-side (rural),20|22,T|V,Land use - driver-side|Area type,1|2
+26,warning,Unlikely combination of Area Type (urban) and Land Use Passenger-side (rural),21|22,U|V,Land use - passenger-side|Area type,1|2
+26,error,If the Carriageway Type is Divided the Number of Lanes must be compatible,13|41,M|AO,Carriageway|Number of lanes,1|

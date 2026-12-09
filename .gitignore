@@ -5,9 +5,10 @@ Data/
 Utility-files/
 
 # Data - nothing 'trade secret' but 'data' nonetheless
-*.csv
-*.xls
-*.xlsx
+#*.csv
+#*.xls
+#*.xlsx
+noSave/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
