@@ -1325,7 +1325,7 @@ if file_format == 'check_spatial':
   new_df = logs(input_batch, input_batch.keys())
   new_df['Row'] = new_df['Row'] + 2 # Offset Index from 0 so Rows show up properly in Log when referencing original Input File
 
-  new_df.to_csv(f'1-{new_filename}-logMissing.csv', index=False)
+  new_df.to_csv(f'opt1_{new_filename}-logMissing.csv', index=False)
 
 # Option '2'; exports 2 files, 1 in ViDA format, 1 a Missing Cell Log
 if file_format == 'convert_spatial':
@@ -1335,33 +1335,33 @@ if file_format == 'convert_spatial':
   #new_df = format_distance(new_df)
   new_df[1]['Row'] = new_df[1]['Row'] + 2 # Offset Index from 0 so Rows show up properly in Log when referencing original Input File
 
-  new_df[0].to_csv(f'2-{new_filename}-vida.csv', index=False, lineterminator="\r\n", encoding="utf-8") 
-  new_df[1].to_csv(f'2-{new_filename}-log.csv', index=False)
+  new_df[0].to_csv(f'opt2_{new_filename}-vida.csv', index=False, lineterminator="\r\n", encoding="utf-8") 
+  new_df[1].to_csv(f'opt2_{new_filename}-log.csv', index=False)
 
 # Option '3'; removes unnecessary Cols for fixing Missed, Errors, etc.
 if file_format == 'clean_spatial':
   print('clean spatial')
   clean_spatial_df = clean_spatial()
-  clean_spatial_df.to_csv(f'3-{new_filename}--WORK-FILE.csv', index=False)
+  clean_spatial_df.to_csv(f'opt3_{new_filename}--WORK-FILE.csv', index=False)
 
 # Option '4'; create Missing CSV from Input CSV 'user_input'
 if file_format == 'create_missing_csv':
   print(f'create missing csv from {user_input}')
   missing_only_csv = create_missing_csv() 
-  missing_only_csv.to_csv(f'4-{new_filename}.csv', index=False)
+  missing_only_csv.to_csv(f'opt4_{new_filename}.csv', index=False)
 
 # Option '5'; strip Missing rows from ViDA
 if file_format == 'strip_missing':
   print(f'strip missing rows from ViDA.')
   stripped_of_missing_csv = strip_missing()
-  stripped_of_missing_csv.to_csv(f'5-{new_filename}.csv', index=False)
+  stripped_of_missing_csv.to_csv(f'opt5_{new_filename}.csv', index=False)
 
 # Option '6'; guess missing using prev/proc RT_UNIQUE
 if file_format == 'guess_missing':
   print(f'guess missing \'speed\' and \'lane width\' fields using prev/proc RT_UNIQUE.')
   print('under construction')
   guessed_csv = guess_missing()
-  guessed_csv.to_csv(f'6-{new_filename}.csv', index=False)
+  guessed_csv.to_csv(f'opt6_{new_filename}.csv', index=False)
 
 ## ANCHOR // END_OF_FILE
 

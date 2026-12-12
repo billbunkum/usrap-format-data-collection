@@ -6,17 +6,17 @@
 Format dc => format Data Collection, a.k.a. "format script"
 "DC" => Data Collection
 
-## WORKFLOW
-Takes a .csv in 'spatial' format, i.e. exported from ArcGIS (after HIS data is included).
-Converts all Data into ViDA codes.
-Extrapolates some data from neighboring Rows with identical RT_Unique (Road name) and fills in eligible missing fields.
-Exports various .CSVs to aid in workflow for correcting ERRORS during Data Collection and also for data missing from HIS.
-Changes Column names into ViDA format.
-Outputs a .CSV in "ViDA" format which can be uploaded to the ViDA site to gain SRS.
+## THIS SCRIPT DOES 
+- Takes a .csv in 'spatial' format, i.e. exported from ArcGIS (after HIS data is included).
+- Converts all Data into ViDA codes.
+- Extrapolates some data from neighboring Rows with identical RT_Unique (Road name) and fills in eligible missing fields.
+- Exports various .CSVs to aid in workflow for correcting ERRORS during Data Collection and also for data missing from HIS.
+- Changes Column names into ViDA format.
+- Outputs a .CSV in "ViDA" format which can be uploaded to the ViDA site to gain SRS.
 
 ## PREPPING FILE FOR ViDA
 - Must add 2 extra columns: 'Latitude' and 'Longitude' (or else ViDA throws odd ERRORS on Validation)
-  [] Will add to Script later
+  [X] Will add to Script later
 
 ## USAGE
 - Need Python v3 downloaded
@@ -25,8 +25,8 @@ Outputs a .CSV in "ViDA" format which can be uploaded to the ViDA site to gain S
 
 - Open Terminal (or CMD), navigate to the folder with: _format-dc.py_
 - Type: `python format-dc.py`
-- script runs and will export: _OPTION-chosen-filename.csv_ and sometimes a second file.
-  Filenames will begin with the "Option" you just selected. In this way, you can track your progress.
+- script runs and will export: _optionNumber-chosen-filename.csv_ and sometimes a second file.
+  Filenames will begin with the Option number you just selected. In this way, you can track your progress.
 
 - **ATTENTION**:
   Script is inteded to take a .CSV in 'spatial' format and to work from there until Option 2 'Convert Spatial (into ViDA)' is used.
@@ -36,10 +36,10 @@ Outputs a .CSV in "ViDA" format which can be uploaded to the ViDA site to gain S
   [Dropbox][2]<link here>
   This CLI script will ingest the .CSV output from Option 1 Check Spatial for Missing and allow the User to easily open Google Street View for those missing Rows.
 
-## WORKFLOW
+## WORKFLOW / STEPS
 Use the Script in the following fashion:
 
-STEPS:
+**STEPS:**
 - Option 3: clean spatial
 
 - Option 6: guess missing*
@@ -57,7 +57,12 @@ STEPS:
   - The last step. "Format-dc" only works with files in 'spatial' format.
   - Once this is done, you cannot go back to 'spatial' format (as of V2.5)
 
-- Option 5*: strip missing -> **under construction**
+- Correcting ERRORS:
+  - It is best to use the Validation Report from ViDA, the Option 2 LOG, and then to correct from (make changes directly to ) the Option 6 file (spatial).
+    - After corrections are made, you can re-run Option 2 "convert spatial to ViDA" and look at the LOG.
+    - When ready, re-upload to ViDA for validation and repeat the process if necessary.
+    **NOTE:**
+    Option 2 will "remove" some of the potential-looking issues, e.g. missing fields, from the Option 6 file. This is due to the conversion process, i.e. ViDA doesn't use all of the Columns present in Option 6.
 
 ## MANUAL POSTPROCESSING
 This step is needed, e.g. when HIS does not have Speed data, Number of Lanes, etc.
